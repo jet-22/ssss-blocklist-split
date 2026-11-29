@@ -2,10 +2,6 @@
 # Title: Super SEO Spam Suppressor
 # Description: A domains blocklist of sites abusing SEO tactics to spam web searches with advertisement, empty content (monetized with ads), malware (looking like ads) and generative AI garbage.
 # Homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
-realbest-prizes4you4.life
-realbest-prizes4you40.life
-realbest-prizes4you41.life
-realbest-prizes4you42.life
 realbest-prizes4you43.life
 realbest-prizes4you44.life
 realbest-prizes4you45.life
@@ -14761,6 +14757,7 @@ salespersonbvppg.buzz
 salesportshoe.com
 salesrentalsservice.com
 salestore-vip.shop
+salestores.shop
 salesupocord.cf
 salesupply.news
 saletipentua.ml
@@ -14849,7 +14846,6 @@ salomonhungary.net
 salomonmarseille.fr
 salomonoutlet.fr
 salomonoutletgermany.de
-salomonoutletireland.com
 salomonoutletstoresusa.com
 salomonparis.fr
 salomonparismagasin.fr
@@ -30115,6 +30111,7 @@ solarflowcrm.com
 solarforex.xyz
 solargeotech.net
 solargier-poland.click
+solarheim.com
 solaricstore.com
 solarien-berlin.de
 solarieshop.dk
@@ -47192,6 +47189,7 @@ teksapienshosting.com
 teksmz.bar
 teksmz.rest
 tekst-piosenki.eu
+tekstnet.com
 tekthost.info
 tektisecicopa.tk
 tekto.pro
@@ -59976,11 +59974,13 @@ trade-call.com
 trade-forex-online.space
 trade-industry.eu
 trade-money.cam
+trade-pro.io
 trade-republic-france.fr
 trade-shop.online
 trade-x.net
 trade.amlin-limited.info
 trade.republicgestion.cc
+trade.republicgestion.com
 trade.xyz
 trade212-fr.fr
 tradeavapro.com
@@ -83485,7 +83485,6 @@ vitalnfo.fr
 vitalprime.fr
 vitals-formulairs.fr
 vitamin-ss.xyz
-vitaminedirekt.com
 vitamines-informations.com
 vitaminizingfrshc.buzz
 vitaminz.si
@@ -84822,7 +84821,6 @@ voresrestaurant.dk
 voresvejle.dk
 vorimelele.cf
 vorisol-fr.fr
-vorisol.com.de
 vorisolofficiel.fr
 vorlemovapli.tk
 vorlidotfou.cf
@@ -104756,7 +104754,6 @@ xxxxcams.xyz
 xxxxclipblog.agency
 xxxxcumwap.buzz
 xxxxhereforum.buzz
-xxxxlutz.shop
 xxxxnewsxcams.xyz
 xxxxnxxhd.agency
 xxxxredhorny.agency
@@ -115856,6 +115853,7 @@ zigb41d.work
 zigcynacomta.tk
 zigggastclapavexib.tk
 ziggssanchintvani.tk
+zignalor.at
 zigoko.bar
 zigora.tokyo
 zigsai.bar
