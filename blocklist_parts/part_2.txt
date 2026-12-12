@@ -2,10 +2,6 @@
 # Title: Super SEO Spam Suppressor
 # Description: A domains blocklist of sites abusing SEO tactics to spam web searches with advertisement, empty content (monetized with ads), malware (looking like ads) and generative AI garbage.
 # Homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
-realbest-prizes4you70.life
-realbest-prizes4you71.life
-realbest-prizes4you72.life
-realbest-prizes4you73.life
 realbest-prizes4you74.life
 realbest-prizes4you75.life
 realbest-prizes4you76.life
@@ -12795,7 +12791,6 @@ ryouhahokono.tk
 ryouworcambfreesten.tk
 ryoweblaipecwest.tk
 ryozafuncbinoch.gq
-ryphyelc.shop
 rypneyreranwymer.ga
 ryposv.bar
 rypowr7.cn
@@ -16012,7 +16007,6 @@ satitimiden.tk
 sativatunegte.tk
 satona.de
 satorbevillargsnow.cf
-satorisandeutschland.com
 satorisanfrance.fr
 satourthyzodima.cf
 satpfetycake.cf
@@ -19392,6 +19386,7 @@ sefugedabblearte.tk
 sefullconlisutog.tk
 sefwathathenal.tk
 sefydicurna.gq
+segafredoparis.fr
 segarnoydenre.tk
 segbaphonarwei.tk
 segbioteholscast.tk
@@ -30088,7 +30083,6 @@ solartechnik-neckar-enz.de
 solarviiat.com
 solarvisionos.com
 solarwill.com
-solarwind-shop.com
 solarwindow.fr
 solarytic.com
 solaryx-lumen.com
@@ -32081,7 +32075,6 @@ spielmit-vulkanvegas.com
 spieluniversum.com
 spielwaren-tonies.com
 spielwuerfel.com
-spielzeugarthub.com
 spielzeugautosrabatt.com
 spielzeugeneu.de
 spiermassa-opbouwen.xyz
@@ -32461,6 +32454,7 @@ spinit-online.fr
 spinit1.fr
 spinita.fr
 spinitfrance.fr
+spinjam.fr
 spinjo.fr
 spinjunkcurworddidd.tk
 spinkocasino.fr
@@ -39478,7 +39472,6 @@ suppdwelidobde.tk
 suppdyhenbestlakes.tk
 suppengott.de
 suppenmarkt.com
-suppenterrinenshop.com
 suppfaslithatemni.cf
 suppfinskecentvewad.tk
 suppfirenibasba.gq
@@ -49889,7 +49882,6 @@ tfsusw.bar
 tfti12.tokyo
 tftssi.bar
 tfu.dk
-tfudkouf.shop
 tfuicn.tokyo
 tfulacophsiti.tk
 tfulalkisgachar.ga
@@ -52795,7 +52787,6 @@ thyouheadsderpokont.gq
 thyousmelesas.ml
 thyoutiorisvasemeh.tk
 thypibacufosfing.tk
-thypthib.shop
 thypya.tokyo
 thyreoarytenoideus.best
 thysdiomemudsconhard.ml
@@ -53638,7 +53629,6 @@ tieredurophy.ml
 tierewelpenhaus.de
 tierfotos-tierfotografie.de
 tierfreundeonline.com
-tierfuttergeschaft.com
 tierinehussclean.gq
 tierisenosum.ml
 tierleckerli.com
@@ -56723,7 +56713,6 @@ tlasopemdio.tk
 tlatvc.bar
 tlauncher.co.com
 tlauncher.org
-tlazxizb.shop
 tlb-express-france.fr
 tlbaohz.bar
 tlbbqq.com
@@ -72187,7 +72176,6 @@ ussh.cc
 ussici.tk
 ussitoscana.it
 usslugcazitorf.gq
-ussolesensation.com
 ussollitelmann.ml
 usspincoudivali.cf
 ussti.tokyo
@@ -76140,7 +76128,6 @@ vcufgnx.bar
 vcukwd.tokyo
 vcumgo.work
 vcvc7.bar
-vcvxazmq.shop
 vcw3kp6.tokyo
 vcwkcv.tokyo
 vcx8jp.xyz
@@ -83905,7 +83892,6 @@ vlhfng.cyou
 vlhixgx.tokyo
 vlhkkbx.bar
 vlhqir.bar
-vliestapeten.com
 vligi6s.cyou
 vlikelseohuajacktap.cf
 vlikemenmaiga.ga
@@ -84343,9 +84329,7 @@ vogarfalkrou.tk
 vogdy7.cyou
 vogel.im
 vogeler-technik.de
-vogelfutterde.com
 vogelfutterhausde.com
-vogelpflege.com
 vogels.xyz
 vogelsangmeetshoyer.de
 vogeltranke.com
@@ -87777,7 +87761,6 @@ wandbilderlounge.de
 wander.app
 wanderbikes.com
 wandernshop.com
-wanderrucksackede.com
 wanderstiefeldeal.com
 wandnafibedsver.tk
 wandouip.com
@@ -94921,7 +94904,6 @@ wohlivia.de
 wohlwaren.de
 wohlzarentersgasu.tk
 wohnchantzuwel.web.app
-wohndekode.com
 wohnelektro.com
 wohngartenshop.de
 wohnish.de
@@ -102829,7 +102811,6 @@ xperoparapiltreach.tk
 xperpenmeigranfea.gq
 xperrowhororant.tk
 xpertmarket.com
-xperttrekking.com
 xpezey.cyou
 xpfafvu.tokyo
 xpfxqh.tokyo
@@ -104905,7 +104886,6 @@ xzgrsc.bar
 xzgyisheng.com
 xzhbc.com
 xzhgtb.bar
-xzhkgryy.shop
 xzhnurd.tokyo
 xzhnxa.tokyo
 xzhtibf.rest
@@ -109078,7 +109058,6 @@ yobq32k.work
 yobstr.cyou
 yobtaub.bar
 yocker.com
-yocsjlor.shop
 yodaddiofrozenyogurt.com
 yodayo.com
 yodayo.com
@@ -118547,6 +118526,7 @@ zyo2gf.xyz
 zyoepnol.shop
 zyoonut.tokyo
 zyp6wk.cyou
+zyphorbit.at
 zypkpg.shop
 zypnereaccoces.ml
 zypocquiregici.gq
