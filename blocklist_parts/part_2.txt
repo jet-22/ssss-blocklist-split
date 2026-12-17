@@ -2,29 +2,6 @@
 # Title: Super SEO Spam Suppressor
 # Description: A domains blocklist of sites abusing SEO tactics to spam web searches with advertisement, empty content (monetized with ads), malware (looking like ads) and generative AI garbage.
 # Homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
-realinvestorsguide.com
-realinvestorsguidetowealthcreation.com
-realinvestorsnqt6osd2.biz
-realinvestorsww62bsrw.biz
-realistyczny.pl
-realite-augmentee.fr
-realite-virtuelle.com
-realitevirtuelle.com
-realityitselfsclaim.biz
-realitymaelstrom.shop
-realitypathing.com
-realityreputedime.com
-realityseasonalone.biz
-realityslovacko.eu
-realityspainlong.bar
-realitystudysfamily.biz
-realitysunny.cz
-realityzlin24.eu
-realizationdatabase.com
-realizelifegirls.bar
-realizemaygrilled.com
-realizesfactsstudent.biz
-realizetrend.com
 realizeweaponfacts.biz
 realjudgptotpoiro.tk
 realkreditten.dk
@@ -476,6 +453,7 @@ reckonftacodownti.tk
 recksmutluamogsicer.cf
 reckversxuhu.gq
 reclaim.ai
+reclamation-cetelem.fr
 reclamation-cnil.fr
 reclamation-cofidis.fr
 reclamation-critairgouv.fr
@@ -483,6 +461,7 @@ reclamation-prime.fr
 reclamation-primevideo.fr
 reclamationprime.fr
 reclamations-mondial-relai.fr
+reclamationservice-client-cetelem.fr
 reclamegasten.nl
 reclapopic.tk
 reclecurto.tk
@@ -8752,7 +8731,6 @@ robstavohelpfranon.gq
 robuleabpeganse.ml
 robullahovitt.ml
 robulllepumeh.ml
-robustwerkzeug.com
 robutreacatdoorf.tk
 robux.store
 robxanq.work
@@ -9813,7 +9791,6 @@ roommeetingjobs.rest
 roommoneydecision.bar
 roommoneysystem.bar
 roommothercountry.biz
-roommyhut.com
 roomnightraiseright.biz
 roomoffersyearlaws.bar
 roomparentweekruns.rest
@@ -10393,7 +10370,6 @@ rouspohani.tk
 rousquimatpiera.tk
 rousrabyra.cf
 rousscranforvihis.gq
-roussebois.com
 roussioboadisju.cf
 rousworlportmibest.tk
 routactfortkemis.gq
@@ -17171,7 +17147,6 @@ schiztiresgill.tk
 schl3.bar
 schlaf-erlebnis.de
 schlafglanz.com
-schlaftabletten-rezeptfrei.org
 schlauchsilierung.at
 schlaukopf.fr
 schleichsite.com
@@ -18338,6 +18313,7 @@ seazarentaibecont.gq
 seazonlu.cf
 sebackterssaresci.gq
 sebacoungofi.tk
+sebagodeckshoesireland.com
 sebagofr.fr
 sebagofrancesoldes.fr
 sebar.life
@@ -20376,6 +20352,7 @@ sepireggendve.gq
 sepivenvipass.ga
 sepiyt.tokyo
 sepjacourca.tk
+sepkicks.com
 seplingvercachandthest.tk
 seplisfawntor.info
 sepoceworhtira.ga
@@ -20824,6 +20801,7 @@ service-client-amazon.fr
 service-client-ameli.fr
 service-client-bnp-paribas.fr
 service-client-bnpparibas.fr
+service-client-cetelem.fr
 service-client-chronopost.fr
 service-client-chronoposte.fr
 service-client-finom.fr
@@ -21140,6 +21118,7 @@ serviceclient-auth.fr
 serviceclient-banquedefrance.fr
 serviceclient-bitpanda.fr
 serviceclient-bnpparibas-pf.fr
+serviceclient-cetelem.fr
 serviceclient-chronopost.fr
 serviceclient-espace.fr
 serviceclient-inform.fr
@@ -21158,6 +21137,7 @@ serviceclientbinance.fr
 serviceclientbnpparis.fr
 serviceclientboursorama.fr
 serviceclientbuylive.fr
+serviceclientcetelem.fr
 serviceclientedf.fr
 serviceclientelpaypal.fr
 serviceclientfree.fr
@@ -24756,6 +24736,7 @@ simsinoscasinofrance.fr
 simsinoscasinologin.fr
 simsinosfrance.fr
 simsinosfrcasino11.fr
+simsinosfrcasino12.fr
 simsinosofficiel.fr
 simsinosonline.fr
 simsinoss-france.fr
@@ -26464,7 +26445,6 @@ skirmishharbour.com
 skiro-servis.si
 skiro-servis.siappmatic.dk
 skirt-discount-store.shop
-skisurfskate.com
 skisurfsports.com
 skitexfrannache.cf
 skitgurhupatt.gq
@@ -27852,7 +27832,6 @@ smartgiftscene.xyz
 smartgiftstar.xyz
 smartgiftworld.xyz
 smartgrids-enedis.fr
-smarthauswerk.com
 smarthbox.fr
 smartheizer.de
 smarthostdns2.info
@@ -29945,7 +29924,6 @@ solaragentuk.online
 solaranlage-lausitz.de
 solaranscaluleh.tk
 solararcade.eu
-solarasys.com
 solarbundesliga.at
 solarc.click
 solarcheck.at
@@ -29975,7 +29953,6 @@ solarnachweis.de
 solarpanelshartfordct.com
 solarpanelspalmbayfl.com
 solarplatten24.de
-solarpowerde.com
 solarprofi-shop.com
 solarpvwerkzeug.com
 solarsinc.com
@@ -31970,11 +31947,9 @@ spidvocharotan.tk
 spiebatigmolles.fr
 spiebatignolles-tp.fr
 spiegato.com
-spiegellhaus.de
 spielbank-badenwurttemberg.de
 spielbucht.ch
 spielburgen.com
-spieldistreet.shop
 spiele-grotte.de
 spielmit-vulkanvegas.com
 spieluniversum.com
@@ -32244,6 +32219,7 @@ spinbetter.online
 spinbi.fr
 spinbicasino.fr
 spinbit-casino.fr
+spinbob-casino.fr
 spinboggpyhtuhena.ga
 spinbos.fr
 spinboss-2026.fr
@@ -32255,6 +32231,7 @@ spinboss-jouer.fr
 spinboss-online.fr
 spinboss1.fr
 spinboss2.fr
+spinboss3.fr
 spinbosscasino1.fr
 spinbosse.fr
 spinbosses.fr
@@ -33701,6 +33678,7 @@ srxmrx.bar
 srxn8a.tokyo
 srxsiq.shop
 srybllo.tokyo
+srylab.bio
 srzenq.cyou
 srzje63.cyou
 srzlfk.tokyo
@@ -39037,7 +39015,6 @@ sunlive.com
 sunlocu.cf
 sunlogic.fr
 sunlogy.fr
-sunlu-printing.com
 sunmolettodelo.tk
 sunmumu.com
 sunnebobsvecock.tk
@@ -39079,7 +39056,6 @@ sunrechabforslac.ga
 sunrecitap.gq
 sunretimas.gq
 sunringcura.tk
-sunrisefundlimited.com
 sunriselake.cf
 sunrisemedicalsas.fr
 sunrite.co.uk
@@ -40932,7 +40908,6 @@ swispearlprovosamaph.tk
 swiss-cdn.ch
 swiss4win-casino.fr
 swissalpha.io
-swissborg.com-prime.app
 swisscorummanagement.com
 swisse-pro.fr
 swissedgponbipyt.gq
@@ -45351,6 +45326,7 @@ tatymosela.ml
 tatzeeforroimo.tk
 tau5gfl.tokyo
 tau9gdz.cyou
+taubenbedarfoutlet.com
 taubenfutterde.com
 tauberringcongsgiver.ml
 taubicomprol.gq
@@ -46546,7 +46522,6 @@ techsslaash.com
 techsslash.com.co
 techsslash.org
 techsslassh.com
-techsupportchat.de
 techsuse.com
 techswap.de
 techtacarcums.tk
@@ -51331,7 +51306,6 @@ theraposgarep.ml
 therapyyearshapeless.com
 therasitalia.it
 theratgamez.com
-theratouch.shop
 therbaridkinglea.ga
 therbinoriverti.tk
 thercapodehomb.tk
@@ -59691,7 +59665,6 @@ trackri.com
 tracks-coli.fr
 tracksbusinessbears.com
 tracksfreezingdomestic.com
-tracksuitshop.de
 tracksvantage.com
 tracktds.site
 tracktracking.com
@@ -59801,7 +59774,6 @@ trade-money.cam
 trade-pro.io
 trade-republic-france.fr
 trade-republic.acces-online.com
-trade-shop.online
 trade-x.net
 trade.republicgestion.cc
 trade.republicgestion.com
@@ -61873,7 +61845,6 @@ trinirliawerssi.tk
 trinityketoacvgummies.com
 trinkbegleiter.shop
 trinkflasche-shop.de
-trinkmeistershop.com
 trinkwasser-filtrierung.ch
 trinniconfvera.tk
 trino-casino.fr
@@ -72951,6 +72922,7 @@ uyae9jd.cyou
 uyaeio.tokyo
 uyagdbc.cyou
 uyahle.tokyo
+uyahoo.fr
 uyak7.tokyo
 uyapb.xyz
 uyas1m8.cyou
@@ -79502,7 +79474,6 @@ villaskovgaard.dk
 villaspin.fr
 villaspincasino.fr
 villatipp.com
-villause.com
 villaverdi-8.de
 villaverganti.it
 villawuffgmbh.com
@@ -82733,7 +82704,6 @@ vip-tube-cam.buzz
 vip-tubes-cams.buzz
 vip-vid-real.xyz
 vip-vidz-blog.xyz
-vip-vision.za.com
 vip-wap-trend.buzz
 vip-web.fr
 vip-xnxx-cams.agency
@@ -87959,7 +87929,6 @@ warmringbangslican.tk
 warmstorinfogi.cf
 warmthelapse.com
 warmthless.best
-warmthvo.com
 warmtistpharnidula.cf
 warmtofeadowsfitwa.cf
 warmuzzparnada.gq
@@ -90504,7 +90473,6 @@ wellmahtnonrocesda.ga
 wellmawenawhoo.ml
 wellmawenawhoo.tk
 wellmaxtumapa.cf
-wellmedshop.com
 wellmerdisusitin.tk
 wellmiterptogmami.gq
 wellmoneydefense.biz
@@ -90703,7 +90671,6 @@ werke-anhangers.com
 werkerswelt-moelln.de
 werkesesneopor.gq
 werksraeder-24.de
-werkstatt-teile.com
 werkstattgerateprofi.com
 werkstattgitter.com
 werkstattmaschinen.com
@@ -90718,7 +90685,6 @@ werkzeuge-maschinen.com
 werkzeugebillig.com
 werkzeugefurprofis.com
 werkzeugeholz.de
-werkzeugemaschinen.com
 werkzeugheld24.de
 werkzeugkammer.com
 werkzeugland.com
@@ -92297,6 +92263,7 @@ wildhub-casino.fr
 wildhub-fr.fr
 wildhub1.fr
 wildhunters.it
+wildies-fr.fr
 wildiescasino.fr
 wildinventionpictures.com
 wilditerdeba.tk
@@ -92378,8 +92345,10 @@ wildstinomatin.gq
 wildsultan-casino-france.fr
 wildsultan-online.fr
 wildsultancasino-france.fr
+wildsultancasino12.fr
 wildsultancasinofrance.fr
 wildsultanfr.fr
+wildsultanfrance.fr
 wildsultanonline.fr
 wildtepdepoted.ml
 wildthesidefunc.tk
@@ -93366,6 +93335,7 @@ winmachances.fr
 winmakercasino.fr
 winmega.fr
 winmegacasino.fr
+winmore.fr
 winmotasgecur.ga
 winmundo.com
 winmutheworkmu.tk
@@ -93515,6 +93485,7 @@ winouicasinofrance.fr
 winouiconnexion.fr
 winouifr.fr
 winouifrcasino11.fr
+winouifrcasino12.fr
 winouionline.fr
 winouis.fr
 winouiw.fr
@@ -94783,7 +94754,6 @@ wohlwaren.de
 wohlzarentersgasu.tk
 wohnchantzuwel.web.app
 wohndekode.com
-wohnelektro.com
 wohngartenshop.de
 wohnish.de
 wohnlichtshop.com
@@ -94795,7 +94765,6 @@ wohnraforcise.tk
 wohnstilform.com
 wohnungsafari.de
 wohnungsaufloesung-berlin.eu
-wohnweltmarkt.com
 wohnwerkos.de
 wohoufordblak.gq
 wohwmj.tokyo
@@ -104488,6 +104457,7 @@ xxxxcams.xyz
 xxxxclipblog.agency
 xxxxcumwap.buzz
 xxxxhereforum.buzz
+xxxxlutz.shop
 xxxxnewsxcams.xyz
 xxxxnxxhd.agency
 xxxxredhorny.agency
@@ -109170,7 +109140,6 @@ younglafrance-eu.fr
 younglafrance.fr
 younglafranceeurope.fr
 younglafranceshop.fr
-younglasuomi.com
 younglavetement.fr
 youngling.best
 youngmusic.biz
@@ -114021,7 +113990,6 @@ zauberhaftergarten.de
 zauchipirockburbai.tk
 zauh4h9.cyou
 zaundm.eu
-zaunfursicherheit.com
 zauredernapet.tk
 zaurim.xyz
 zauskynatbeje.tk
