@@ -2,6 +2,11 @@
 # Title: Super SEO Spam Suppressor
 # Description: A domains blocklist of sites abusing SEO tactics to spam web searches with advertisement, empty content (monetized with ads), malware (looking like ads) and generative AI garbage.
 # Homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
+readysitecenter.xyz
+readysiteglobal.xyz
+readysitepalace.xyz
+readysitespin.xyz
+readyslotcenter.xyz
 readyslotglobal.xyz
 readyslotplanet.xyz
 readyslotscene.xyz
@@ -2177,6 +2182,7 @@ reinetheful.tk
 reineunasydamle.tk
 reinewsdwatun.gq
 reineygultuilos.ga
+reinhard-hofegger.at
 reinholdmetall.ee
 reinholdrasenmaher.com
 reinigungcampbad.com
@@ -7987,7 +7993,6 @@ ritsupathots.ga
 ritteroutlet.de
 ritualsecretododesligue.shop
 ritualshopper.com
-ritualsnectar.shop
 ritualsofself.shop
 ritualsoutlet.fr
 ritualwants.com
@@ -12108,8 +12113,11 @@ runcrannypots.com
 runcsenlozap.tk
 rund-ums-pony-de.de
 rundegeraperde.tk
+rundfunkbeitrag-24.de
 rundfunkbeitrag-portal-online.de
+rundfunkbeitrag-service.de
 rundfunkbeitragsserviceonline.de
+rundfunkonline.de
 rundfunkportal.de
 rundiffusion.com
 rundiffusion.com
@@ -22962,7 +22970,6 @@ sgefgalltadoctni.tk
 sgefkidcibartu.ga
 sgefnawatersca.tk
 sgel.dk
-sgelectrics24.com
 sgen-espace-client.fr
 sgenacexberna.cf
 sgeneinfoclients.fr
@@ -24664,6 +24671,7 @@ silamuzh.store
 silanwoote.cf
 silaschepemestpet.tk
 silasila.tk
+silbarkrift.com
 silbecherila.tk
 silberschmuckpro.com
 silbetupearfund.tk
@@ -30386,7 +30394,6 @@ solosalute.it
 solosport24.it
 solovair-fr.fr
 solovair-france.fr
-solovair.at
 solovairbelgium.net
 solovairbrasil.com
 solovaircanada.net
@@ -34697,6 +34704,7 @@ stamlopobima.gq
 stammepederve.ml
 stammeskleidung.de
 stammholz.com
+stammholzhandel.pl
 stamnesvingrenfo.tk
 stampfetid.com
 stampmulticolor.eu
@@ -45791,6 +45799,7 @@ tavolacaldadagino.it
 tavolpamotadit.tk
 tavorello.net
 tavorn.ru
+tavreskol.cloud
 tavxuj.tokyo
 tawacrolecint.tk
 tawarticage.cf
@@ -63127,6 +63136,7 @@ trustmedz.com
 trustonamedia.com
 trustonlinepharmacy.com
 trustpharm.to
+trustpharmsonline.com
 trustpilot-fr.fr
 trustss.com
 trustup.online
@@ -63190,6 +63200,7 @@ trxu24.cyou
 try.homepromag.com
 try0vg.cyou
 try2explore.com
+trybal.net
 trybod.my.id
 trycasmaloori.cf
 trycatchdebug.net
@@ -77001,6 +77012,7 @@ veltaspphelengdowsmet.cf
 velthebepoti.gq
 veltingdellra.tk
 veltriscapital.com
+veltronprime24.com
 velttemptavesinlie.gq
 velucrafounquikind.gq
 veluflex.com
@@ -104791,7 +104803,6 @@ xxxherereal.agency
 xxxhotblog.buzz
 xxxlibz.com
 xxxlogo.dk
-xxxlutz-eu.shop
 xxxmeri.com
 xxxmessages.com
 xxxmom.webcam
@@ -115049,7 +115060,6 @@ zenherald.com
 zenhost.me
 zenithwave.nl
 zenitybeauty.ro
-zeniya.pro
 zenlinks.info
 zenlisebezzterb.ml
 zenmate.com
@@ -118030,6 +118040,7 @@ zulcontcompratu.gq
 zulfye.bar
 zuli.pm
 zuliconcklininex.ml
+zuljacek.pl
 zulkba.bar
 zulkba.rest
 zulkovska.eu
