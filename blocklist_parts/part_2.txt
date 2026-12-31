@@ -2,6 +2,12 @@
 # Title: Super SEO Spam Suppressor
 # Description: A domains blocklist of sites abusing SEO tactics to spam web searches with advertisement, empty content (monetized with ads), malware (looking like ads) and generative AI garbage.
 # Homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
+readyrewardcapital.xyz
+readyrewardplanet.xyz
+readyrewardscene.xyz
+readyservenow.com
+readysiteasteroid.xyz
+readysitecapital.xyz
 readysitecenter.xyz
 readysiteglobal.xyz
 readysitepalace.xyz
@@ -3803,6 +3809,7 @@ reprinade.tk
 reproachoctavian.com
 reproduced.xyz
 reproduction-enligne.fr
+reproglivraison.fr
 reprogram-colis.fr
 reprogramation-parcel.fr
 reprogrammation-colis.fr
@@ -14883,7 +14890,6 @@ saleemrizwan.com
 salefecupa.ml
 saleforholiday.vin
 salehasafdarglobalconsulting.com
-salehokasports.com
 salejcb.de
 salelcov.click
 salemeds24.com
@@ -24172,7 +24178,6 @@ sidee.xyz
 sideeyemothersdinner.xyz
 sidehalfra.ga
 sidehustlemoney.beehiiv.com
-sideinstaller.com
 sidencuchisoft.cf
 sidening.my.id
 sidennabarcha.tk
@@ -44955,7 +44960,6 @@ tanmykarnopusyn.gq
 tannaeblacnersta.gq
 tannalulalnati.tk
 tannaverseeta.cf
-tanner-shoes.com
 tannibabforktar.tk
 tannighcetbera.tk
 tannimurni.tk
@@ -51201,7 +51205,6 @@ thehealthyrituals.shop
 thehenryrange.co.uk
 thehepsttars.cf
 theheraldnewstoday.com
-thehickorygolfer.com
 thehiddenbay.com
 thehiddenlibrary.xyz
 thehindu.com.in
@@ -71136,7 +71139,6 @@ upanexbema.ga
 upangioringsleev.tk
 upantanboonkdisc.tk
 upanymmen.ml
-upap-papu.post
 upaphaptimi.tk
 upapver.my.id
 upaq507.shop
@@ -72696,7 +72698,6 @@ uttelywallutt.gq
 uttespisoto.tk
 uttlin.xyz
 uttorw.xyz
-uttpforum.st
 uttudecembgan.tk
 uttx40.shop
 utu1gi.cyou
@@ -108378,7 +108379,6 @@ ying996.com
 ying997.com
 ying998.com
 ying999.com
-yinga-vital.de
 yingfeidi.com
 yinghuawang.com
 yingkehz.com
