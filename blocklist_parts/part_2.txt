@@ -2,6 +2,22 @@
 # Title: Super SEO Spam Suppressor
 # Description: A domains blocklist of sites abusing SEO tactics to spam web searches with advertisement, empty content (monetized with ads), malware (looking like ads) and generative AI garbage.
 # Homepage: https://github.com/NotaInutilis/Super-SEO-Spam-Suppressor
+readynetcenter.xyz
+readynetequator.xyz
+readyplacecapital.xyz
+readyplaceglobal.xyz
+readyplacelands.buzz
+readyplaceplane.xyz
+readyplacescene.xyz
+readyplacespin.xyz
+readyplacestar.xyz
+readyplacewonder.xyz
+readyplaceworld.xyz
+readypointcapital.xyz
+readypointglobe.xyz
+readypointplay.xyz
+readypointscene.xyz
+readypointspin.xyz
 readyprizeglobal.xyz
 readyrewardcapital.xyz
 readyrewardplanet.xyz
@@ -2446,6 +2462,7 @@ relai-infraction.fr
 relais-col-is.fr
 relais-colissimo.fr
 relais-infos-services.fr
+relais-mondial.fr
 relais-notification.fr
 relais-planifier.com
 relais-suivi.fr
@@ -14581,6 +14598,7 @@ safety-yahooconnect.fr
 safetydetectives.com
 safetyguard.xyz
 safetyks.com
+safetyundwork.com
 safetywebgate.com
 safewayus.com
 safewebbrowsing-zone.com
@@ -16301,6 +16319,7 @@ sauforeecili.ga
 sauformideti.ga
 saugamovomime.ga
 saugarbarcfitmoukh.gq
+saugerauto.com
 saugetefos.tk
 sauglitover.cf
 saugloucawapten.gq
@@ -17628,6 +17647,7 @@ schraderbilliger.com
 schraders-pension.de
 schrannenhallemuenchen.buzz
 schraubenhub.de
+schrauberp.com
 schravenschilderwerken.nl
 schrebergarten-finden.de
 schreeu.tokyo
@@ -26694,6 +26714,7 @@ skims-suomi.com
 skimsfr.fr
 skimsfrance.fr
 skimsfrancefr.fr
+skimspolska.pl
 skimsromania.com
 skimss.at
 skimssuomi.com
@@ -34003,7 +34024,6 @@ srxmrx.bar
 srxn8a.tokyo
 srxsiq.shop
 srybllo.tokyo
-srylab.bio
 srzenq.cyou
 srzje63.cyou
 srzlfk.tokyo
@@ -35162,6 +35182,7 @@ startoolrasureli.ga
 startoptions.com
 startoucyclworlfark.gq
 startprimevid.fr
+startrade.co
 startrend.co.uk
 startroomsrichs.rest
 starttostory.com
@@ -38338,6 +38359,7 @@ sucardehunonmi.ml
 sucbingkingpen.ga
 sucbiophocimade.gq
 succatetyfmu.tk
+succesdigitalpro.fr
 success.ai
 success.ai
 success666.com
@@ -51198,7 +51220,6 @@ theharbourplace.com
 theharityhild.buzz
 thehdhub4u.com
 thehealthyapron.com
-thehealthyrituals.shop
 thehenryrange.co.uk
 thehepsttars.cf
 theheraldnewstoday.com
@@ -58546,6 +58567,7 @@ topgadgets.ro
 topgameserver.fr
 topgartenservice.de
 topgastronomie.com
+topgear.to
 topgilosi.ml
 topgirl.si
 topgjq.tokyo
@@ -61763,6 +61785,7 @@ trettenquipriv.cf
 tretvicacofur.gq
 tretymtrannomarthems.cf
 treu8b.shop
+treubiss.shop
 treudata-service.de
 treuhand-cologne.de
 treuhand-consulta.de
@@ -69969,6 +69992,7 @@ unite.ai
 unite.ai
 unitechnica.com
 unitedmetalbuildings.com
+unitednudesale.com
 unitedweswing.com
 unitel.xyz
 unitfxcom.xyz
@@ -101632,6 +101656,7 @@ xmanour.xyz
 xmanpower.fr
 xmasschmuck.com
 xmate.pp.ua
+xmaxi-soins.fr
 xmb.cc
 xmbjqp.shop
 xmbsiu.cyou
